@@ -29,7 +29,7 @@ A few things we'd rather not like to see:
 
 If you modify an existing file, follow the style of the code in there.
 
-If you create a new JavaScript file, please add at least some documentation that explains the usage and scope of the file. You can omit documentation for methods that are self-explanatory.
+If you create a new Java class, please add at least some documentation that explains the usage and scope of the class. You can omit documentation for methods that are self-explanatory.
 
 ### Git ###
 
