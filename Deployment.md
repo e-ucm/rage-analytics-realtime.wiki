@@ -21,7 +21,7 @@ This file will need to be linked with the [Rage Analytics Backend module](https:
 
 `mvn clean test`
 
-If you want to [contribute](https://github.com/e-ucm/rage-analytics-backend/wiki/Contributing) with pull requests you should always run this command prior to creating the pull request to assure that your changes haven't broken any tests. [Travis CI](https://travis-ci.org/e-ucm/rage-analytics-realtime) will automatically do this for you when the pull request is created. If the tests aren't passed successfully the pull request will not be considered ready and won't be accepted.
+If you want to [contribute](https://github.com/e-ucm/rage-analytics-realtime/wiki/Contributing) with pull requests you should always run this command prior to creating the pull request to assure that your changes haven't broken any tests. [Travis CI](https://travis-ci.org/e-ucm/rage-analytics-realtime) will automatically do this for you when the pull request is created. If the tests aren't passed successfully the pull request will not be considered ready and won't be accepted.
 
 You can start using the `realtime-jar-with-dependencies.jar` with the following commands: 
 
