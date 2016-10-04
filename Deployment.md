@@ -7,13 +7,13 @@ Before we start running some scripts you will need to have installed [Maven](htt
 
 #### Maven ####
 
-Start by downloading the [current stable Maven release](https://maven.apache.org/download.cgi) and reading through the [instalation guide](https://maven.apache.org/install.html).
+Start by downloading the [current stable Maven release](https://maven.apache.org/download.cgi) and reading through the [installation guide](https://maven.apache.org/install.html).
 
 #### Install ####
 
 `mvn clean install`
 
-Will automatically download and install all the aditional [dependencies](https://github.com/e-ucm/rage-analytics-realtime/blob/master/pom.xml#L19) required by this module. This command will also compile a `.jar` file inside the automatically generated `/target` folder in the root of the project. E.g. `/target/realtime-jar-with-dependencies.jar`.
+Will automatically download and install all the additional [dependencies](https://github.com/e-ucm/rage-analytics-realtime/blob/master/pom.xml#L19) required by this module. This command will also compile a `.jar` file inside the automatically generated `/target` folder in the root of the project. E.g. `/target/realtime-jar-with-dependencies.jar`.
 
 This file will need to be linked with the [Rage Analytics Backend module](https://github.com/e-ucm/rage-analytics-backend).
 
